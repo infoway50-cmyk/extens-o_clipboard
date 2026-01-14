@@ -1,0 +1,157 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  width: 320px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#status-msg {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+main {
+  padding: 16px;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+  margin-bottom: 16px;
+}
+
+.primary-btn:hover {
+  background-color: #2980b9;
+}
+
+.clip-list {
+  list-style: none;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* --- ESTILOS DOS ITENS DA LISTA (Atualizado) --- */
+
+.clip-item {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.1s, border-color 0.2s;
+  font-size: 13px;
+  
+  /* Flexbox para alinhar Texto na esquerda e Botão X na direita */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.clip-item:hover {
+  border-color: #3498db;
+  transform: translateX(2px);
+}
+
+/* O texto deve ocupar o espaço disponível e cortar se for longo */
+.clip-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-right: 8px;
+  flex-grow: 1; 
+  display: flex;
+  align-items: center;
+}
+
+/* --- ETIQUETAS (BADGES) --- */
+
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-right: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  flex-shrink: 0; /* Impede a etiqueta de amassar */
+}
+
+.badge.link { background-color: #e3f2fd; color: #1976d2; border: 1px solid #bbdefb; }
+.badge.code { background-color: #2d3436; color: #dfe6e9; border: 1px solid #636e72; font-family: monospace; }
+.badge.text { background-color: #f1f2f6; color: #747d8c; border: 1px solid #dfe4ea; }
+
+/* --- BOTÃO DE DELETAR --- */
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ff6b6b;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  opacity: 0.6;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.delete-btn:hover {
+  opacity: 1;
+  background-color: #ffecec;
+}
+
+/* Rodapé */
+.empty-state {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  font-size: 12px;
+  padding: 20px 0;
+}
+
+footer {
+  border-top: 1px solid #eee;
+  padding: 8px;
+  text-align: center;
+}
+
+.text-btn {
+  background: none;
+  border: none;
+  color: #e74c3c;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.text-btn:hover {
+  text-decoration: underline;
+}
